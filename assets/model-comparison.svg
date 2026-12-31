@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="288" viewBox="0 0 960 288" role="img" aria-labelledby="title desc">
+  <title id="title">ML Lab — Mean absolute error</title>
+  <desc id="desc">Fifteen training and five test points per experiment, zero noise and k equal to three. On a straight line, linear regression scores 0.00 and KNN 1.33. On a curved trend, linear regression scores 8.61 and KNN 2.18. Lower is better.</desc>
+  <rect width="960" height="288" rx="16" fill="#0d1a2d"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f5f8fc">
+    <text x="32" y="43" font-size="25" font-weight="700">Mean absolute error</text>
+    <text x="926" y="42" text-anchor="end" font-size="18" fill="#bfd1e7">Lower is better</text>
+    <path d="M32 65H928M480 82V216M32 232H928" stroke="#31425b" fill="none"/>
+    <g font-size="20" font-weight="700">
+      <text x="32" y="102">Straight line</text>
+      <text x="510" y="102">Curved trend</text>
+    </g>
+    <g font-size="18" fill="#d6e1f2">
+      <text x="32" y="149">Linear regression</text><text x="32" y="196">KNN</text>
+      <text x="510" y="149">Linear regression</text><text x="510" y="196">KNN</text>
+    </g>
+    <g fill="#203651">
+      <rect x="188" y="134" width="190" height="17" rx="3"/><rect x="188" y="181" width="190" height="17" rx="3"/>
+      <rect x="666" y="134" width="190" height="17" rx="3"/><rect x="666" y="181" width="190" height="17" rx="3"/>
+    </g>
+    <rect x="666" y="134" width="163.59" height="17" rx="3" fill="#91acff"/>
+    <rect x="188" y="181" width="25.27" height="17" rx="3" fill="#52dbbd"/>
+    <rect x="666" y="181" width="41.42" height="17" rx="3" fill="#52dbbd"/>
+    <g text-anchor="end" font-family="Consolas, monospace" font-size="20" font-weight="700">
+      <text x="450" y="150" fill="#aec4ff">0.00</text><text x="450" y="197" fill="#68e1c9">1.33</text>
+      <text x="928" y="150" fill="#aec4ff">8.61</text><text x="928" y="197" fill="#68e1c9">2.18</text>
+    </g>
+    <text x="32" y="267" font-size="18" fill="#bfd1e7">15 training points   ·   5 test points   ·   Zero noise   ·   3 neighbors</text>
+  </g>
+</svg>
