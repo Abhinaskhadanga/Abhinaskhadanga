@@ -9,6 +9,14 @@ I build machine learning tools that let people compare models and inspect indivi
 
 ## Data science & machine learning
 
+### [BikeDemand](https://github.com/Abhinaskhadanga/BikeDemand) · Time series forecasting and explainable ML
+
+I compared three regression models with simple baselines for next-day bike rentals in Washington, DC. Over 92 test days, Huber regression reduced mean absolute error by **6.2%** compared with using yesterday’s count. My [SQL analysis](https://github.com/Abhinaskhadanga/BikeDemand/blob/main/analysis.sql) shows the gain came from October. The baseline did better in November and December.
+
+[![Q4 2012 bike rentals. Average absolute error was 892 rides per day for Huber regression and 952 for yesterday’s count.](https://raw.githubusercontent.com/Abhinaskhadanga/BikeDemand/main/backtest.svg)](https://github.com/Abhinaskhadanga/BikeDemand#where-the-model-failed)
+
+The [FastAPI replay](https://github.com/Abhinaskhadanga/BikeDemand#run-the-replay) runs locally with Docker. Select October 29 to see how SHAP explains the model’s largest miss.
+
 ### [ML Lab](https://github.com/Abhinaskhadanga/ML-LAB) · Interactive regression experiments
 
 I built a browser-based Python workspace where learners can change the data, fit models and trace prediction errors. In the [model comparison lab](https://ml-lab.abhinaskhadanga631.workers.dev/#models), switch **Straight line** to **Curved trend**. Linear regression fits the line exactly, while K-nearest neighbors gives the lowest mean absolute error on the curve.
